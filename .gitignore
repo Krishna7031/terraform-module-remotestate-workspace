@@ -20,3 +20,9 @@ terraform.rc
 
 # Ignore your SSH private key file
 infra-key-ec2
+
+# Ignore Terraform working directory
+.terraform/
+remote-infra/.terraform/
+**/.terraform/
+
