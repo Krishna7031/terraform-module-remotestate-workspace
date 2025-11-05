@@ -1,0 +1,23 @@
+# Ignore Terraform local files and folders
+.terraform/
+
+# Ignore Terraform state files
+*.tfstate
+*.tfstate.*
+
+# Ignore crash log files
+crash.log
+
+# Ignore override files (optional)
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Ignore CLI config files
+.terraformrc
+terraform.rc
+
+# Ignore your SSH private key file
+infra-key-ec2
+infra-key-ec2.pub
